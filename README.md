@@ -1,8 +1,8 @@
 # OS Lab: The Quantum Vault Deadlock
 
 ## Student Info
-- Name: YOUR NAME
-- Student ID: YOUR ID
+- Name: Tanghoun Sunlong
+- Student ID: IDTB110058
 
 ---
 
